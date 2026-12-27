@@ -5,9 +5,9 @@
 
 给 Windows 指针换身新衣
 
-**1.2.1 · Windows 10 / 11 x64 · 免费使用**
+**1.2.2 · Windows 10 / 11 x64 · 免费使用**
 
-[预览两套光标](https://xiaoyi94277.github.io/PointerAtelier/)　·　[**下载安装程序**](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.1/PointerAtelier-Setup-x64-1.2.1.exe)　·　[完整包 ZIP](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.1/PointerAtelier-1.2.1-x64.zip)　·　[反馈问题](https://github.com/xiaoyi94277/PointerAtelier/issues/new/choose)
+[预览两套光标](https://xiaoyi94277.github.io/PointerAtelier/)　·　[**下载安装程序**](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.2/PointerAtelier-Setup-x64-1.2.2.exe)　·　[完整包 ZIP](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.2/PointerAtelier-1.2.2-x64.zip)　·　[反馈问题](https://github.com/xiaoyi94277/PointerAtelier/issues/new/choose)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
@@ -31,17 +31,21 @@
 
 <p align="center"><img src="assets/island.png" width="490" alt="灵动岛里的套装和指针大小调节"></p>
 
+## 在衣柜里更新
+
+使用 1.2.0 或 1.2.1 时，请先手动安装上方的 1.2.2。此后在「设置」里点「检查更新」即可查看新版本和更新内容。点击「立即更新」后，衣柜会下载并校验安装包，完成覆盖安装后重新打开，保留你的光标和设置。自动检查只提醒，不会擅自安装。
+
 ## 安装与校验
 
 下载 EXE，或解压完整包后运行其中的安装程序。此版本尚未进行代码签名，Windows 可能提示未知发布者。请核对来源和安装程序的 SHA-256，如果不一致请勿运行。
 
 ```powershell
-Get-FileHash .\PointerAtelier-Setup-x64-1.2.1.exe -Algorithm SHA256
+Get-FileHash .\PointerAtelier-Setup-x64-1.2.2.exe -Algorithm SHA256
 ```
 
-`df0b042f7c30274bfc096c095cad5bcb1994cd553b9b367301d84e046ad81090`
+`b6ab94bc69ba1165b4864966976d96c7b783ca0d58518642825d525aa4d650ac`
 
-[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.1/SHA256SUMS-v1.2.1.txt)
+[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.2/SHA256SUMS-v1.2.2.txt)
 
 不同工具共用 Windows 系统指针，请避免同时开启多个指针守护程序。首次安装时，开机自启动、后台守护和自动检查更新均默认关闭。打开左下角的「设置」，可分别调整这三项，也可手动检查更新、反馈问题或查看条款。
 

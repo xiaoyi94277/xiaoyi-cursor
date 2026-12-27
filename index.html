@@ -82,11 +82,11 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color
 <header id="top"><div class="wrap">
 <nav><a href="#top" class="brand"><img src="assets/icon.png" alt="">小弈指针衣柜</a><div class="links"><a href="#look">衣柜预览</a><a href="#island">灵动岛</a><a href="#faq">安装与帮助</a><a href="#get">免费下载 ↓</a></div></nav>
 <div class="hero">
-<div><div class="version"><i></i> 1.2.1 &nbsp; · &nbsp; Windows 10 / 11</div>
+<div><div class="version"><i></i> 1.2.2 &nbsp; · &nbsp; Windows 10 / 11</div>
 <h1>给指针<span>换身新衣</span></h1>
 <p class="lead">内置两套光标，每套 15 种指针状态。<wbr>拖入自己的光标，随时在灵动岛切换。</p>
-<div class="actions" id="get"><a class="dl" href="downloads/PointerAtelier-Setup-x64-1.2.1.exe" download><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.6 8.5 1.4v7.8H0zm10-1.4L20 0v9.2H10zM0 10.7h8.5v7.9L0 17.3zm10 0h10V20l-10-1.3z"/></svg>免费下载 Windows 版</a><a class="file" href="downloads/PointerAtelier-1.2.1-x64.zip" download>完整包 ZIP ↓</a></div>
-<p class="meta">x64 系统 &nbsp; · &nbsp; 安装包 50.7 MB &nbsp; · &nbsp; 无需管理员权限</p></div>
+<div class="actions" id="get"><a class="dl" href="downloads/PointerAtelier-Setup-x64-1.2.2.exe" download><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.6 8.5 1.4v7.8H0zm10-1.4L20 0v9.2H10zM0 10.7h8.5v7.9L0 17.3zm10 0h10V20l-10-1.3z"/></svg>免费下载 Windows 版</a><a class="file" href="downloads/PointerAtelier-1.2.2-x64.zip" download>完整包 ZIP ↓</a></div>
+<p class="meta">x64 系统 &nbsp; · &nbsp; 安装包 50.8 MB &nbsp; · &nbsp; 无需管理员权限</p></div>
 <div class="art"><div class="stage" id="try"><i aria-hidden="true" class="star s1">✦</i><i aria-hidden="true" class="star s2">✦</i><i aria-hidden="true" class="star s3">✦</i><i aria-hidden="true" class="star s4">✦</i><img id="hero" src="assets/qxlz.png" alt="公孙离 · 祈雪灵祝光标"></div>
 <div class="tab" id="pack" role="group" aria-label="切换内置光标预览"><button data-id="qxlz" aria-pressed="true"><img src="assets/qxlz-48.png" alt="">公孙离 · 祈雪灵祝</button><button data-id="ysk" aria-pressed="false"><img src="assets/ysk-48.png" alt="">王昭君 · 映山客</button></div></div>
 </div></div></header>
@@ -97,12 +97,13 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color
 <section id="island" class="isle"><div><div class="label">灵动岛</div><h2>把常用套装放在屏幕顶端</h2><p>点灵动岛左右箭头切换光标，或展开后直接点选套装。调节大小也会同步到 Windows。想细看每种状态时，点「打开衣柜」就能回来。</p></div><figure><img src="assets/island.png" alt="灵动岛显示映山客、祈雪灵祝及 Windows 系统方案"></figure></section>
 <section id="faq" class="faq"><div><div class="label">常见问题</div><h2>安装与帮助</h2></div>
 <div><details open><summary>如何安装？</summary><p>下载 EXE，或解压完整包后运行安装程序。首次打开时会显示免费使用说明，点击「开始使用」即可。当前版本尚未进行代码签名，Windows 可能提示「未知发布者」。请先确认来源并核对校验值。若已安装其他光标工具，试用前请避免同时开启多个守护程序。</p></details>
-<details><summary>如何核对安装包？</summary><p>用 PowerShell 的 Get-FileHash 读取安装包的 SHA-256，核对以下数值。</p><code>df0b042f7c30274bfc096c095cad5bcb1994cd553b9b367301d84e046ad81090</code><a href="downloads/SHA256SUMS.txt" download>下载校验文件</a></details>
+<details><summary>如何核对安装包？</summary><p>用 PowerShell 的 Get-FileHash 读取安装包的 SHA-256，核对以下数值。</p><code>b6ab94bc69ba1165b4864966976d96c7b783ca0d58518642825d525aa4d650ac</code><a href="downloads/SHA256SUMS.txt" download>下载校验文件</a></details>
+<details><summary>怎样从旧版本升级？</summary><p>1.2.0 和 1.2.1 用户请先下载并运行本页的安装程序。自 1.2.2 起，在衣柜的「设置」中点「检查更新」，有新版本时选择「查看更新」。点击「立即更新」后，衣柜会下载安装包、校验文件并自动重启，保留光标和设置。</p></details>
 <details><summary>会自动联网或开机运行吗？</summary><p>首次安装时，自动检查更新、开机自启动和后台守护均默认关闭。在衣柜左下角打开「设置」，可分别开启这三项，也可直接点「检查更新」。检查时只读取 GitHub 版本信息，不会自动下载安装。</p></details>
 <details><summary>怎样反馈问题？</summary><p>打开「设置 → 反馈问题」，复制反馈模板。请写明 Windows 版本、操作步骤与实际结果，避免附带隐私信息。登录 GitHub 即可提交反馈，内容会公开显示。</p><a href="feedback.txt" download>下载反馈模板</a></details>
 <details><summary>怎样卸载和保留套装？</summary><p>从 Windows 的应用列表中卸载「小弈指针衣柜」。询问是否删除数据时，选「否」可保留导入的套装和偏好设置。</p></details></div></section>
 </main>
-<footer class="wrap"><span>小弈指针衣柜 &nbsp;·&nbsp; 1.2.1</span><div><a href="TERMS.txt">使用条款与隐私说明</a><a href="THIRD-PARTY-NOTICES.txt">第三方声明</a><a href="#top">回到顶部 ↑</a></div></footer>
+<footer class="wrap"><span>小弈指针衣柜 &nbsp;·&nbsp; 1.2.2</span><div><a href="TERMS.txt">使用条款与隐私说明</a><a href="THIRD-PARTY-NOTICES.txt">第三方声明</a><a href="#top">回到顶部 ↑</a></div></footer>
 <script>
 function tabs(id,on){const box=document.getElementById(id);for(const btn of box.children)btn.onclick=()=>{for(const other of box.children)other.setAttribute('aria-pressed',String(other===btn));on(btn.dataset.id,btn.textContent)}}
 tabs('pack',(v,text)=>{const img=document.getElementById('hero');img.src='assets/'+v+'.png';img.alt=text+'光标';document.getElementById('top').dataset.pack=v})
