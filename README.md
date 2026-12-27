@@ -41,7 +41,7 @@ Get-FileHash .\PointerAtelier-Setup-x64-1.2.0.exe -Algorithm SHA256
 
 `9c7b8fc3b893dd7aa894aca035da2824a810fb8dd39a08eb12bb7fb4bf230be2`
 
-[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.0/SHA256SUMS.txt)
+[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.0/SHA256SUMS-v1.2.0.txt)
 
 不同工具共用 Windows 系统指针，请避免同时开启多个指针守护程序。首次安装时，开机自启动、后台守护和自动检查更新均默认关闭。打开左下角的「设置」，可分别调整这三项，也可手动检查更新、反馈问题或查看条款。
 
