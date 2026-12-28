@@ -7,7 +7,7 @@
 
 **1.2.3 · Windows 10 / 11 x64 · 免费使用**
 
-[预览两套光标](https://xiaoyi94277.github.io/PointerAtelier/)　·　[**下载安装程序**](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.3/PointerAtelier-Setup-x64-1.2.3.exe)　·　[完整包 ZIP](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.3/PointerAtelier-1.2.3-x64.zip)　·　[反馈问题](https://github.com/xiaoyi94277/PointerAtelier/issues/new/choose)
+[预览两套光标](https://xiaoyi94277.github.io/xiaoyi-cursor/)　·　[**下载安装程序**](https://github.com/xiaoyi94277/xiaoyi-cursor/releases/download/v1.2.3/PointerAtelier-Setup-x64-1.2.3.exe)　·　[完整包 ZIP](https://github.com/xiaoyi94277/xiaoyi-cursor/releases/download/v1.2.3/PointerAtelier-1.2.3-x64.zip)　·　[反馈问题](https://github.com/xiaoyi94277/xiaoyi-cursor/issues/new/choose)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
@@ -49,7 +49,7 @@ Get-FileHash .\PointerAtelier-Setup-x64-1.2.3.exe -Algorithm SHA256
 
 `feb61b337caffe3774bbfc33431eb7b0750cf740364c705faa85bc8394b15ae7`
 
-[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/PointerAtelier/releases/download/v1.2.3/SHA256SUMS-v1.2.3.txt)
+[下载 EXE 和 ZIP 的校验值](https://github.com/xiaoyi94277/xiaoyi-cursor/releases/download/v1.2.3/SHA256SUMS-v1.2.3.txt)
 
 不同工具共用 Windows 系统指针，请避免同时开启多个指针守护程序。首次安装时，开机自启动、后台守护和自动检查更新均默认关闭。打开左下角的「设置」，可分别调整这三项，也可手动检查更新、反馈问题或查看条款。
 
