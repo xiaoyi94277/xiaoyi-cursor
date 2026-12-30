@@ -1,2 +1,2 @@
-feb61b337caffe3774bbfc33431eb7b0750cf740364c705faa85bc8394b15ae7  PointerAtelier-Setup-x64-1.2.3.exe
-3857609d88ad3e0f3f273834d3a3f941d3d2ba1afdd0b06a10ab04b22a144e2e  PointerAtelier-1.2.3-x64.zip
+29458b0cca406969dd1e843daa598d8ac218a34bc9e1baee9b05690fb4aa08f7  PointerAtelier-Setup-x64-1.2.4.exe
+e69b7d63e0d2d44378d045bdcdb6f8a31b9c929ec7dbdb3d2d59d2e5a1344d5a  PointerAtelier-1.2.4-x64.zip

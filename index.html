@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小弈指针衣柜 · Windows 光标管理工具</title>
+<meta name="description" content="小弈指针衣柜 1.2.4 免费下载。五套内置光标，新增桑启的海盐诗旅、鸣野蒿和朵莉亚的神骥鸣幻洲。支持 Windows 10 / 11 x64。">
 <link rel="icon" href="assets/icon.png">
 <style>
 :root{--ink:#18254b;--muted:#586785;--blue:#315bdf;--line:#dee4f3;--card:#fff;--violet:#6d60df}
@@ -17,7 +18,7 @@ nav{height:84px;position:relative;z-index:1}
 .links{gap:34px;font-size:14px;color:#4b5876}
 .links a:hover,footer a:hover,summary:hover{color:var(--blue)}
 .links a:last-child{padding:7px 19px;color:var(--blue);border-radius:30px;background:#e9efff;font-weight:600}
-header{position:relative;overflow:hidden;background:radial-gradient(ellipse at 81% 36%,#f6dafa 0%,transparent 43%),radial-gradient(ellipse at 52% 90%,#d9ebff,transparent 50%),linear-gradient(120deg,#fcfdff 13%,#ecf3ff 70%,#fff1fa);border-bottom:1px solid #e3e8f9}
+header{position:relative;overflow:hidden;background:radial-gradient(ellipse at 81% 36%,var(--glow,#ccefff) 0%,transparent 43%),radial-gradient(ellipse at 52% 90%,#d9ebff,transparent 50%),linear-gradient(120deg,#fcfdff 13%,#ecf3ff 70%,#fff1fa);border-bottom:1px solid #e3e8f9}
 .hero{display:grid;grid-template-columns:53% 47%;align-items:center;min-height:510px;padding:34px 0 66px}
 .version{font-size:13px;font-weight:650;color:#3758aa;gap:10px}
 .version i{width:8px;height:8px;border-radius:50%;background:#4975ff;box-shadow:0 0 0 5px #4975ff12;margin-left:5px}
@@ -29,13 +30,13 @@ h1 span{color:var(--blue)}.lead{text-wrap:balance;color:var(--muted);max-width:4
 .file{padding:10px;color:#3d5591;font-size:14px;font-weight:600}
 .meta{margin-top:18px;color:#637495;font-size:13px}
 .art{text-align:center;min-width:0}
-header{--cursor:url("assets/qxlz-48.png") 3 23, auto}
-header[data-pack=ysk]{--cursor:url("assets/ysk-48.png") 5 20, auto}
-#pack button{padding:8px clamp(7px,1.1vw,18px);white-space:nowrap;font-size:clamp(12px,1.4vw,14px)}
-#pack{max-width:100%;margin-top:8px}
-@media(max-width:355px){#pack button img{display:none}}
-.stage{position:relative;isolation:isolate;display:grid;place-items:center;height:360px;cursor:var(--cursor,auto)}
-.stage img{height:310px;width:310px;max-width:78%;object-fit:contain;filter:drop-shadow(0 18px 20px #43439d23);transform:rotate(-5deg);transition:transform .3s ease}
+header[data-pack=hysl]{--cursor:url("assets/hysl-48.png") 3 17, auto;--glow:#bfe8ff}
+header[data-pack=myh]{--cursor:url("assets/myh-48.png") 3 19, auto;--glow:#d7f6d5}
+header[data-pack=sjmhz]{--cursor:url("assets/sjmhz-48.png") 3 19, auto;--glow:#e3dcff}
+header[data-pack=ysk]{--cursor:url("assets/ysk-48.png") 5 20, auto;--glow:#ecdfff}
+header[data-pack=qxlz]{--cursor:url("assets/qxlz-48.png") 3 23, auto;--glow:#f6dafa}
+.stage{position:relative;isolation:isolate;display:grid;place-items:center;height:314px;cursor:var(--cursor,auto)}
+.stage img{height:280px;width:280px;max-width:78%;object-fit:contain;filter:drop-shadow(0 18px 20px #43439d23);transform:rotate(-5deg);transition:transform .3s ease}
 .stage:hover img{transform:rotate(0) translateY(-5px)}
 .stage:before,.stage:after{content:"";position:absolute;border-radius:50%;z-index:-1}
 .stage:before{height:91%;aspect-ratio:1;border:1px solid #ffffffdc;background:linear-gradient(138deg,#ffffffab,#eff8ff0a);box-shadow:inset 4px 3px 25px #ffffff80}
@@ -46,6 +47,14 @@ header[data-pack=ysk]{--cursor:url("assets/ysk-48.png") 5 20, auto}
 .tab button{display:flex;align-items:center;gap:7px;font-weight:600;color:#576787;padding:7px 19px;border-radius:42px;font-size:14px}
 .tab button img{width:26px;height:26px}
 .tab [aria-pressed=true]{background:var(--ink);color:white;box-shadow:0 3px 10px #17275120}
+.pack-name{display:flex;justify-content:center;align-items:center;gap:9px;min-height:30px;margin-top:4px;font-weight:700;font-size:17px}
+.pack-name small{background:#e3ecff;color:#204dc7;border-radius:7px;font-size:12px;padding:1px 7px;line-height:1.65}
+#pack{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:min(100%,378px);margin-top:8px}
+#pack button{justify-content:center;padding:0;height:54px;border-radius:28px;transition:background-color .2s ease}
+#pack button[aria-pressed=false]:hover{background:#e6edff}
+#pack button img{width:42px;height:42px;transition:transform .2s ease}
+#pack button:hover img{transform:translateY(-2px)}
+@media(max-width:380px){#pack button img{width:36px;height:36px}#pack button{height:46px}}
 main{padding:70px 0 48px}h2{font-size:clamp(26px,2.7vw,38px);letter-spacing:-.035em;line-height:1.4}
 .label{color:#4766ca;font-size:14px;font-weight:700;margin-bottom:10px;gap:8px}
 .label:before{content:'';width:18px;height:3px;border-radius:3px;background:currentColor}
@@ -76,36 +85,73 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);font-size:13px;color
  main{padding-top:44px}.features,.isle,.faq{grid-template-columns:1fr;gap:24px}.features{margin:24px 0 44px}.isle{padding:28px 20px}.isle p{max-width:none}
  .faq{padding-top:46px}.row{align-items:flex-start;gap:14px;flex-wrap:wrap}.shot{margin-top:18px;border-radius:20px}.shot img{border-radius:9px}.tab button{padding:7px 13px}.dl{font-size:15px;padding:13px 18px}.file{padding:5px}.lead{max-width:25em}.stage:before{max-width:82%}
 }
+@media(max-width:360px){.hero{padding:20px 0 26px}h1{margin:14px 0 12px}.meta{font-size:12px}.stage{height:210px;margin-top:12px}.stage img{height:196px;width:196px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head>
 <body>
-<header id="top"><div class="wrap">
+<header id="top" data-pack="hysl"><div class="wrap">
 <nav><a href="#top" class="brand"><img src="assets/icon.png" alt="">小弈指针衣柜</a><div class="links"><a href="#look">衣柜预览</a><a href="#island">灵动岛</a><a href="#faq">安装与帮助</a><a href="#get">免费下载 ↓</a></div></nav>
 <div class="hero">
-<div><div class="version"><i></i> 1.2.3 &nbsp; · &nbsp; Windows 10 / 11</div>
+<div><div class="version"><i></i> 1.2.4 &nbsp; · &nbsp; Windows 10 / 11</div>
 <h1>给指针<span>换身新衣</span></h1>
-<p class="lead">内置两套光标，每套 15 种指针状态。<wbr>拖入自己的光标，随时在灵动岛切换。</p>
-<div class="actions" id="get"><a class="dl" href="downloads/PointerAtelier-Setup-x64-1.2.3.exe" download><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.6 8.5 1.4v7.8H0zm10-1.4L20 0v9.2H10zM0 10.7h8.5v7.9L0 17.3zm10 0h10V20l-10-1.3z"/></svg>免费下载 Windows 版</a><a class="file" href="downloads/PointerAtelier-1.2.3-x64.zip" download>完整包 ZIP ↓</a></div>
-<p class="meta">x64 系统 &nbsp; · &nbsp; 安装包 50.8 MB &nbsp; · &nbsp; 无需管理员权限</p></div>
-<div class="art"><div class="stage" id="try"><i aria-hidden="true" class="star s1">✦</i><i aria-hidden="true" class="star s2">✦</i><i aria-hidden="true" class="star s3">✦</i><i aria-hidden="true" class="star s4">✦</i><img id="hero" src="assets/qxlz.png" alt="公孙离 · 祈雪灵祝光标"></div>
-<div class="tab" id="pack" role="group" aria-label="切换内置光标预览"><button data-id="qxlz" aria-pressed="true"><img src="assets/qxlz-48.png" alt="">公孙离 · 祈雪灵祝</button><button data-id="ysk" aria-pressed="false"><img src="assets/ysk-48.png" alt="">王昭君 · 映山客</button></div></div>
+<p class="lead">桑启、朵莉亚的三套新光标已加入衣柜。<br>五套光标随心切换，也能拖入自己的收藏。</p>
+<div class="actions" id="get"><a class="dl" href="downloads/PointerAtelier-Setup-x64-1.2.4.exe" download><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.6 8.5 1.4v7.8H0zm10-1.4L20 0v9.2H10zM0 10.7h8.5v7.9L0 17.3zm10 0h10V20l-10-1.3z"/></svg>免费下载 Windows 版</a><a class="file" href="downloads/PointerAtelier-1.2.4-x64.zip" download>完整包 ZIP ↓</a></div>
+<p class="meta">x64 系统 &nbsp; · &nbsp; 安装包 82.4 MB &nbsp; · &nbsp; 无需管理员权限</p></div>
+<div class="art">
+<div class="stage" id="try"><i aria-hidden="true" class="star s1">✦</i><i aria-hidden="true" class="star s2">✦</i><i aria-hidden="true" class="star s3">✦</i><i aria-hidden="true" class="star s4">✦</i><img id="hero" src="assets/hysl.png" alt="桑启 · 海盐诗旅光标" fetchpriority="high"></div>
+<p class="pack-name" aria-live="polite" aria-atomic="true"><span id="pack-name">桑启 · 海盐诗旅</span><small id="pack-new">新增</small></p>
+<div class="tab" id="pack" role="group" aria-label="切换五套内置光标预览">
+<button type="button" data-id="hysl" data-new data-src="assets/hysl.png" title="桑启 · 海盐诗旅" aria-label="桑启 · 海盐诗旅" aria-pressed="true"><img src="assets/hysl-48.png" alt=""></button>
+<button type="button" data-id="myh" data-new data-src="assets/myh.png" title="桑启 · 鸣野蒿" aria-label="桑启 · 鸣野蒿" aria-pressed="false"><img src="assets/myh-48.png" alt=""></button>
+<button type="button" data-id="sjmhz" data-new data-src="assets/sjmhz.png" title="朵莉亚 · 神骥鸣幻洲" aria-label="朵莉亚 · 神骥鸣幻洲" aria-pressed="false"><img src="assets/sjmhz-48.png" alt=""></button>
+<button type="button" data-id="ysk" data-src="assets/ysk.png" title="王昭君 · 映山客" aria-label="王昭君 · 映山客" aria-pressed="false"><img src="assets/ysk-48.png" alt=""></button>
+<button type="button" data-id="qxlz" data-src="assets/qxlz.png" title="公孙离 · 祈雪灵祝" aria-label="公孙离 · 祈雪灵祝" aria-pressed="false"><img src="assets/qxlz-48.png" alt=""></button>
+</div></div>
 </div></div></header>
 <main class="wrap">
 <section id="look"><div class="row"><div><div class="label">衣柜预览</div><h2>日间清亮，夜间柔和</h2></div><div class="tab" id="theme" role="group" aria-label="切换界面预览"><button data-id="day" aria-pressed="true">日间</button><button data-id="night" aria-pressed="false">夜间</button></div></div>
-<div class="shot"><img id="screen" src="assets/day.png" alt="日间衣柜，映山客套装"></div>
-<div class="features"><article><h3>整套拖入</h3><p>把 .cur、.ani 文件或文件夹拖到衣柜里。自动按目录整理，原文件保留在原处。</p></article><article><h3>先看效果，再应用</h3><p>切换深浅背景，查看光标原尺寸。预览不会更换方案，点击「应用到系统」并确认即可更换。</p></article><article><h3>随时换回原方案</h3><p>首次更改前自动备份相关指针设置。想用回之前的指针，点击「恢复原方案」。</p></article></div></section>
-<section id="island" class="isle"><div><div class="label">灵动岛</div><h2>把常用套装放在屏幕顶端</h2><p>点击窗口右上角的最小化按钮，衣柜会直接收进灵动岛。用左右箭头切换套装，展开后还能调节指针大小。点「打开衣柜」就能回来。</p></div><figure><img src="assets/island.png" alt="灵动岛显示映山客、祈雪灵祝及 Windows 系统方案"></figure></section>
+<div class="shot"><img id="screen" src="assets/day.png" alt="日间衣柜，五套内置光标和指针状态预览"></div>
+<div class="features"><article><h3>整套拖入</h3><p>拖入 .cur、.ani 文件或文件夹，衣柜会按目录整理成套。原文件保留在原处。</p></article><article><h3>先看效果，再应用</h3><p>每套内置光标有 15 种状态，其中 4 种带动画。点击卡片就能预览，不会改变系统指针。</p></article><article><h3>随时换回原方案</h3><p>应用前自动备份原方案。套装缺少的状态使用 Windows 默认指针，点「恢复原方案」可换回之前的指针。</p></article></div></section>
+<section id="island" class="isle"><div><div class="label">灵动岛</div><h2>把常用套装放在屏幕顶端</h2><p>点击窗口右上角的最小化按钮，衣柜会直接收进灵动岛。用左右箭头切换套装，展开后还能调节指针大小。点「打开衣柜」就能回来。</p></div><figure><img src="assets/island.png" alt="在灵动岛切换光标套装或调整指针大小"></figure></section>
 <section id="faq" class="faq"><div><div class="label">常见问题</div><h2>安装与帮助</h2></div>
 <div><details open><summary>如何安装？</summary><p>下载 EXE，或解压完整包后运行安装程序。首次打开时会显示免费使用说明，点击「开始使用」即可。当前版本尚未进行代码签名，Windows 可能提示「未知发布者」。请先确认来源并核对校验值。若已安装其他光标工具，试用前请避免同时开启多个守护程序。</p></details>
-<details><summary>如何核对安装包？</summary><p>用 PowerShell 的 Get-FileHash 读取安装包的 SHA-256，核对以下数值。</p><code>feb61b337caffe3774bbfc33431eb7b0750cf740364c705faa85bc8394b15ae7</code><a href="downloads/SHA256SUMS.txt" download>下载校验文件</a></details>
+<details><summary>以前换过光标，会混用两套指针吗？</summary><p>从衣柜或灵动岛切换时，软件会先载入 Windows 默认指针，再应用新套装。套装未提供的状态使用系统默认指针。如果其他工具仍在后台接管指针，请先关闭它的守护功能。</p></details>
+<details><summary>如何核对安装包？</summary><p>用 PowerShell 的 Get-FileHash 读取安装包的 SHA-256，核对以下数值。</p><code>29458b0cca406969dd1e843daa598d8ac218a34bc9e1baee9b05690fb4aa08f7</code><a href="downloads/SHA256SUMS.txt" download>下载校验文件</a></details>
 <details><summary>怎样从旧版本升级？</summary><p>1.2.0 和 1.2.1 用户请先下载并运行本页的安装程序。自 1.2.2 起，在衣柜的「设置」中点「检查更新」，有新版本时选择「查看更新」。点击「立即更新」后，衣柜会下载安装包、校验文件并自动重启，保留光标和设置。</p></details>
 <details><summary>会自动联网或开机运行吗？</summary><p>首次安装时，自动检查更新、开机自启动和后台守护均默认关闭。在衣柜左下角打开「设置」，可分别开启这三项，也可直接点「检查更新」。检查时只读取 GitHub 版本信息，不会自动下载安装。</p></details>
 <details><summary>怎样反馈问题？</summary><p>打开「设置 → 反馈问题」，复制反馈模板。请写明 Windows 版本、操作步骤与实际结果，避免附带隐私信息。登录 GitHub 即可提交反馈，内容会公开显示。</p><a href="feedback.txt" download>下载反馈模板</a></details>
 <details><summary>怎样卸载和保留套装？</summary><p>从 Windows 的应用列表中卸载「小弈指针衣柜」。询问是否删除数据时，选「否」可保留导入的套装和偏好设置。</p></details></div></section>
 </main>
-<footer class="wrap"><span>小弈指针衣柜 &nbsp;·&nbsp; 1.2.3</span><div><a href="TERMS.txt">使用条款与隐私说明</a><a href="THIRD-PARTY-NOTICES.txt">第三方声明</a><a href="#top">回到顶部 ↑</a></div></footer>
+<footer class="wrap"><span>小弈指针衣柜 &nbsp;·&nbsp; 1.2.4</span><div><a href="TERMS.txt">使用条款与隐私说明</a><a href="THIRD-PARTY-NOTICES.txt">第三方声明</a><a href="#top">回到顶部 ↑</a></div></footer>
 <script>
-function tabs(id,on){const box=document.getElementById(id);for(const btn of box.children)btn.onclick=()=>{for(const other of box.children)other.setAttribute('aria-pressed',String(other===btn));on(btn.dataset.id,btn.textContent)}}
-tabs('pack',(v,text)=>{const img=document.getElementById('hero');img.src='assets/'+v+'.png';img.alt=text+'光标';document.getElementById('top').dataset.pack=v})
-tabs('theme',(v,text)=>{let img=document.getElementById('screen');img.src='assets/'+v+'.png';img.alt=text+'衣柜界面';img.parentElement.classList.toggle('dark',v==='night')})
+function tabs(id,select){
+  const buttons=Array.from(document.getElementById(id).children)
+  buttons.forEach((button,index)=>{
+    button.addEventListener('click',()=>{
+      for(const item of buttons)item.setAttribute('aria-pressed',String(item===button))
+      select(button)
+    })
+    button.addEventListener('keydown',event=>{
+      if(event.key!=='ArrowRight'&&event.key!=='ArrowLeft')return
+      event.preventDefault()
+      const next=buttons[(index+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length]
+      next.focus()
+      next.click()
+    })
+  })
+}
+tabs('pack',button=>{
+  const image=document.getElementById('hero')
+  image.src=button.dataset.src
+  image.alt=button.title+'光标'
+  document.getElementById('pack-name').textContent=button.title
+  document.getElementById('pack-new').hidden=!button.hasAttribute('data-new')
+  document.getElementById('top').dataset.pack=button.dataset.id
+})
+tabs('theme',button=>{
+  const image=document.getElementById('screen')
+  image.src='assets/'+button.dataset.id+'.png'
+  image.alt=button.textContent+'衣柜，五套内置光标和指针状态预览'
+  image.parentElement.classList.toggle('dark',button.dataset.id==='night')
+})
 </script></body></html>
